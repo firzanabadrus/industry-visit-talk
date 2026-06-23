@@ -23,9 +23,9 @@ It was a privilege to attend the industry talk hosted by iZeno. The session, fea
 
 Key takeaways included:
 
-🔥 Real-world Applications: Moving beyond textbook knowledge to see how AI is actively driving automation, credit assessment, and business forecasting.
-🔥 The Future Job Market: A clear look at the skills in high demand for emerging roles like AI Engineers, Data Scientists, and Data Analysts.
-🔥 Continuous Learning: A strong reminder that to stay relevant, we must keep pace with the swift technological shifts.
+- Real-world Applications: Moving beyond textbook knowledge to see how AI is actively driving automation, credit assessment, and business forecasting.
+- The Future Job Market: A clear look at the skills in high demand for emerging roles like AI Engineers, Data Scientists, and Data Analysts.
+- Continuous Learning: A strong reminder that to stay relevant, we must keep pace with the swift technological shifts.
 
 I'm incredibly grateful to the team from iZeno for taking the time to share their expertise with students. This experience has absolutely reinforced my desire to build a career in this dynamic field.
 
